@@ -1,0 +1,97 @@
+Month,Department,Category,Budget_INR,Actual_INR
+Jan,Sales,Revenue,520000,535000
+Feb,Sales,Revenue,540000,525000
+Mar,Sales,Revenue,560000,572000
+Apr,Sales,Revenue,575000,568000
+May,Sales,Revenue,590000,610000
+Jun,Sales,Revenue,610000,602000
+Jul,Sales,Revenue,625000,640000
+Aug,Sales,Revenue,640000,632000
+Sep,Sales,Revenue,660000,675000
+Oct,Sales,Revenue,680000,671000
+Nov,Sales,Revenue,700000,715000
+Dec,Sales,Revenue,730000,748000
+Jan,Sales,Operating Expenses,135000,142000
+Feb,Sales,Operating Expenses,138000,136000
+Mar,Sales,Operating Expenses,142000,149000
+Apr,Sales,Operating Expenses,145000,151000
+May,Sales,Operating Expenses,148000,145000
+Jun,Sales,Operating Expenses,150000,158000
+Jul,Sales,Operating Expenses,153000,155000
+Aug,Sales,Operating Expenses,156000,162000
+Sep,Sales,Operating Expenses,160000,157000
+Oct,Sales,Operating Expenses,165000,171000
+Nov,Sales,Operating Expenses,170000,176000
+Dec,Sales,Operating Expenses,175000,181000
+Jan,Marketing,Revenue,0,0
+Feb,Marketing,Revenue,0,0
+Mar,Marketing,Revenue,0,0
+Apr,Marketing,Revenue,0,0
+May,Marketing,Revenue,0,0
+Jun,Marketing,Revenue,0,0
+Jul,Marketing,Revenue,0,0
+Aug,Marketing,Revenue,0,0
+Sep,Marketing,Revenue,0,0
+Oct,Marketing,Revenue,0,0
+Nov,Marketing,Revenue,0,0
+Dec,Marketing,Revenue,0,0
+Jan,Marketing,Operating Expenses,65000,62000
+Feb,Marketing,Operating Expenses,68000,71000
+Mar,Marketing,Operating Expenses,70000,73500
+Apr,Marketing,Operating Expenses,72000,69000
+May,Marketing,Operating Expenses,75000,79000
+Jun,Marketing,Operating Expenses,78000,81500
+Jul,Marketing,Operating Expenses,80000,77500
+Aug,Marketing,Operating Expenses,82000,86000
+Sep,Marketing,Operating Expenses,85000,89000
+Oct,Marketing,Operating Expenses,88000,85500
+Nov,Marketing,Operating Expenses,90000,94000
+Dec,Marketing,Operating Expenses,95000,98500
+Jan,Technology,Revenue,0,0
+Feb,Technology,Revenue,0,0
+Mar,Technology,Revenue,0,0
+Apr,Technology,Revenue,0,0
+May,Technology,Revenue,0,0
+Jun,Technology,Revenue,0,0
+Jul,Technology,Revenue,0,0
+Aug,Technology,Revenue,0,0
+Sep,Technology,Revenue,0,0
+Oct,Technology,Revenue,0,0
+Nov,Technology,Revenue,0,0
+Dec,Technology,Revenue,0,0
+Jan,Technology,Operating Expenses,95000,92000
+Feb,Technology,Operating Expenses,97000,101000
+Mar,Technology,Operating Expenses,99000,104000
+Apr,Technology,Operating Expenses,102000,100000
+May,Technology,Operating Expenses,105000,109000
+Jun,Technology,Operating Expenses,108000,112000
+Jul,Technology,Operating Expenses,110000,107000
+Aug,Technology,Operating Expenses,112000,117000
+Sep,Technology,Operating Expenses,115000,119000
+Oct,Technology,Operating Expenses,118000,121000
+Nov,Technology,Operating Expenses,120000,125000
+Dec,Technology,Operating Expenses,125000,130000
+Jan,Administration,Revenue,0,0
+Feb,Administration,Revenue,0,0
+Mar,Administration,Revenue,0,0
+Apr,Administration,Revenue,0,0
+May,Administration,Revenue,0,0
+Jun,Administration,Revenue,0,0
+Jul,Administration,Revenue,0,0
+Aug,Administration,Revenue,0,0
+Sep,Administration,Revenue,0,0
+Oct,Administration,Revenue,0,0
+Nov,Administration,Revenue,0,0
+Dec,Administration,Revenue,0,0
+Jan,Administration,Operating Expenses,72000,74000
+Feb,Administration,Operating Expenses,73000,71000
+Mar,Administration,Operating Expenses,74000,76000
+Apr,Administration,Operating Expenses,75000,78000
+May,Administration,Operating Expenses,76000,74500
+Jun,Administration,Operating Expenses,77000,79000
+Jul,Administration,Operating Expenses,78000,81500
+Aug,Administration,Operating Expenses,79000,77500
+Sep,Administration,Operating Expenses,80000,83000
+Oct,Administration,Operating Expenses,81000,85000
+Nov,Administration,Operating Expenses,82000,80000
+Dec,Administration,Operating Expenses,84000,87000
